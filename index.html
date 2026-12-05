@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ES LO DE MENOS BARBERIA · Barracas, Buenos Aires</title>
+<meta name="description" content="Barbería en Barracas con 5.0 estrellas en Google. Cortes fade, clásicos, barba y corte infantil. Llamá para pedir tu turno.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ES LO DE MENOS BARBERIA · Estilo y precisión en Barracas">
+<meta property="og:description" content="5.0 en Google. Fade, corte clásico, barba y corte infantil. Vieytes 1225, Barracas. Llamá para pedir tu turno.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=1200&q=70">
+<meta name="theme-color" content="#111111">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111111;--card:#1C1C1C;--cu:#C59D5F;--tx:#EFEAE2;--mut:#A8A29A;--ln:#2e2a25}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--tx);font:400 1rem/1.65 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.logo{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.02em;line-height:1.1}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--cu);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.demo{background:var(--cu);color:#111;text-align:center;font-size:.75rem;font-weight:600;padding:6px 12px}
+nav{position:sticky;top:0;z-index:50;background:rgba(17,17,17,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-size:1.15rem;font-weight:700;color:var(--cu);white-space:nowrap}
+.links{display:flex;gap:26px;font-size:.92rem;font-weight:500;color:var(--mut)}
+.links a:hover{color:var(--cu)}
+.btn{display:inline-block;background:var(--cu);color:#111;font-weight:700;padding:12px 22px;border-radius:4px;font-size:.95rem;transition:background .2s,transform .2s}
+.btn:hover{background:#d8b172;transform:translateY(-2px)}
+.btn.lg{padding:17px 30px;font-size:1.05rem}
+.btn.ghost{background:transparent;color:var(--tx);border:1px solid #5a4e3d}
+.btn.ghost:hover{background:#1f1b16;border-color:var(--cu)}
+.acts{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.hero{position:relative;min-height:88vh;display:flex;align-items:center;background:#1a1a1a url("https://images.unsplash.com/photo-1585747860715-2ba37e788b70?auto=format&fit=crop&w=1800&q=70") center/cover no-repeat}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(17,17,17,.95) 15%,rgba(17,17,17,.55) 70%,rgba(17,17,17,.75))}
+.hero .wrap{position:relative;padding-top:60px;padding-bottom:60px}
+.badge{display:inline-block;border:1px solid var(--cu);color:var(--cu);padding:6px 14px;border-radius:99px;font-size:.85rem;font-weight:600;margin-bottom:22px}
+.hero h1{font-size:clamp(2.6rem,8vw,5.4rem);font-weight:700;max-width:12ch}
+.hero p{max-width:48ch;color:#d4cec5;font-size:1.1rem;margin:22px 0 32px}
+section{padding:84px 0}
+h2{font-size:clamp(2rem,5vw,3rem);font-weight:600;margin-bottom:10px}
+.sub{color:var(--mut);margin-bottom:38px;max-width:56ch}
+.menu{max-width:720px;background:var(--card);border-radius:6px;padding:8px 28px}
+.row{display:flex;align-items:baseline;gap:12px;padding:20px 0;border-bottom:1px solid var(--ln)}
+.row:last-child{border:0}
+.row h3{font-size:1.25rem;font-weight:500}
+.row i{flex:1;border-bottom:1px dotted #55493a;transform:translateY(-4px)}
+.row b{font-family:Oswald,sans-serif;font-size:1.5rem;color:var(--cu);font-weight:600}
+.note{font-size:.85rem;color:var(--mut);margin-top:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.ph{position:relative;aspect-ratio:3/4;border-radius:6px;overflow:hidden;background:#262626}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.ph:hover img{transform:scale(1.05)}
+.ph span{position:absolute;left:0;right:0;bottom:0;padding:40px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-family:Oswald,sans-serif;text-transform:uppercase;font-size:1.1rem}
+.rev{background:var(--card);padding:26px;border-radius:6px;border-top:3px solid var(--cu)}
+.rev .st{color:var(--cu);letter-spacing:2px;margin-bottom:10px}
+.rev p{margin-bottom:14px}
+.rev h3{font-size:1.1rem;font-weight:500}
+.rev small{color:var(--mut)}
+footer{background:#0b0b0b;border-top:1px solid var(--ln);padding:64px 0 48px}
+.fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:36px}
+footer h3{color:var(--cu);font-size:1.1rem;margin-bottom:12px}
+footer p,footer a.u{color:#cfc9bf}
+footer a.u{text-decoration:underline;text-underline-offset:3px}
+footer .btn{margin-top:14px}
+.copy{margin-top:44px;color:var(--mut);font-size:.8rem}
+@media(max-width:760px){.links{display:none}.logo{font-size:.95rem}nav .btn{padding:10px 14px;font-size:.85rem}section{padding:60px 0}.hero{min-height:80vh}.btn.lg{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="demo">VERSIÓN DE MUESTRA — Lista para activar en el dominio oficial de ES LO DE MENOS BARBERIA</div>
+
+<nav>
+ <div class="wrap">
+  <a class="logo" href="#inicio">ES LO DE MENOS BARBERIA</a>
+  <div class="links"><a href="#servicios">Servicios</a><a href="#estilos">Estilos</a><a href="#opiniones">Opiniones</a><a href="#ubicacion">Ubicación</a></div>
+  <a class="btn" href="tel:+541171359720">Pedir Turno</a>
+ </div>
+</nav>
+
+<header class="hero" id="inicio">
+ <div class="wrap">
+  <span class="badge">★ 5.0 en Google • Barracas</span>
+  <h1>Estilo, precisión y buena onda en Barracas</h1>
+  <p>Atención personalizada para adultos y niños. Cortes prolijos, barba bien perfilada y un trato de barrio.</p>
+  <div class="acts">
+   <a class="btn lg" href="tel:+541171359720">Llamar para Turno (+54 11 7135-9720)</a>
+   <a class="btn ghost lg" target="_blank" rel="noopener" href="https://wa.me/5491171359720?text=Hola!%20Quisiera%20consultar%20por%20un%20turno%20en%20Es%20Lo%20De%20Menos%20Barberia">Consultar por WhatsApp</a>
+  </div>
+ </div>
+</header>
+
+<section id="servicios">
+ <div class="wrap">
+  <h2>Servicios y Tarifas</h2>
+  <p class="sub">Lo que hacemos, sin vueltas.</p>
+  <div class="menu">
+   <div class="row"><h3>Corte Clásico / Fade</h3><i></i><b>$12.000</b></div>
+   <div class="row"><h3>Corte + Barba Completa</h3><i></i><b>$16.500</b></div>
+   <div class="row"><h3>Arreglo de Barba con toalla caliente</h3><i></i><b>$8.000</b></div>
+   <div class="row"><h3>Corte Infantil</h3><i></i><b>$10.000</b></div>
+  </div>
+  <p class="note">Valores estimados en pesos argentinos. Confirmá el precio final al pedir tu turno.</p>
+ </div>
+</section>
+
+<section id="estilos" style="background:#151515">
+ <div class="wrap">
+  <h2>Estilos y Trabajos</h2>
+  <p class="sub">Degradados limpios, cortes de siempre y barbas al milímetro.</p>
+  <div class="grid">
+   <div class="ph"><img loading="lazy" alt="Corte fade degradado" src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=700&q=70" onerror="this.style.display='none'"><span>Fade degradado</span></div>
+   <div class="ph"><img loading="lazy" alt="Corte clásico de barbería" src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=700&q=70" onerror="this.style.display='none'"><span>Corte clásico</span></div>
+   <div class="ph"><img loading="lazy" alt="Perfilado de barba" src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?auto=format&fit=crop&w=700&q=70" onerror="this.style.display='none'"><span>Perfilado de barba</span></div>
+  </div>
+ </div>
+</section>
+
+<section id="opiniones">
+ <div class="wrap">
+  <h2>Opiniones de Clientes en Google (5.0 ★)</h2>
+  <p class="sub">Lo que destacan quienes nos calificaron con 5 estrellas.</p>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+   <div class="rev"><div class="st">★★★★★</div><p>Destacó la gran profesionalidad del equipo, la excelente atención y la buena onda que se vive en el local.</p><h3>Antonella A.</h3><small>Reseña de 5 estrellas en Google</small></div>
+   <div class="rev"><div class="st">★★★★★</div><p>Valoró la paciencia y el excelente trato con los niños, además de la prolijidad en cada corte.</p><h3>Nahara M.</h3><small>Reseña de 5 estrellas en Google</small></div>
+   <div class="rev"><div class="st">★★★★★</div><p>Resaltó el ambiente alegre del barrio, la predisposición para atender y los precios accesibles.</p><h3>Ari C.</h3><small>Reseña de 5 estrellas en Google</small></div>
+  </div>
+ </div>
+</section>
+
+<footer id="ubicacion">
+ <div class="wrap">
+  <div class="fg">
+   <div><h3>ES LO DE MENOS BARBERIA</h3><p>Estilo, precisión y buena onda en Barracas.</p></div>
+   <div><h3>Dirección</h3><p>Vieytes 1225, Barracas, CABA</p><a class="btn" target="_blank" rel="noopener" href="https://maps.google.com/?q=Vieytes+1225,+Barracas,+Buenos+Aires">Abrir en Google Maps</a></div>
+   <div><h3>Horarios</h3><p>Lunes a Sábados<br>10:00 a 20:00 hs</p></div>
+   <div><h3>Contacto</h3><p><a class="u" href="tel:+541171359720">+54 11 7135-9720</a></p><p><a class="u" target="_blank" rel="noopener" href="https://wa.me/5491171359720?text=Hola!%20Quisiera%20consultar%20por%20un%20turno%20en%20Es%20Lo%20De%20Menos%20Barberia">Consultar por WhatsApp</a></p></div>
+  </div>
+  <p class="copy">© ES LO DE MENOS BARBERIA · Versión de muestra</p>
+ </div>
+</footer>
+</body>
+</html>
